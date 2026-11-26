@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#ecfccb"/><ellipse cx="200" cy="270" rx="120" ry="9" fill="#00000018"/><g transform="rotate(-8 200 160)">
+<rect x="156" y="106" width="88" height="140" rx="12" fill="#fff" stroke="#d4d4d8" stroke-width="3"/>
+<rect x="156" y="106" width="88" height="46" rx="12" fill="#22c55e"/><rect x="156" y="140" width="88" height="12" fill="#16a34a"/>
+<rect x="166" y="64" width="68" height="52" rx="10" fill="#bbf7d0" stroke="#86efac" stroke-width="3"/>
+<rect x="172" y="164" width="56" height="44" rx="6" fill="#fde047"/>
+<text x="200" y="192" font-family="sans-serif" font-size="16" font-weight="800" fill="#854d0e" text-anchor="middle">COLA</text>
+<text x="200" y="232" font-family="sans-serif" font-size="12" font-weight="700" fill="#16a34a" text-anchor="middle">20 g</text></g></svg>

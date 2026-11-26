@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#e5e7eb"/><ellipse cx="200" cy="270" rx="120" ry="9" fill="#00000018"/><g transform="rotate(-3 200 150)">
+<rect x="100" y="56" width="200" height="196" rx="10" fill="#1f2937"/>
+<rect x="118" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="138" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="158" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="178" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="198" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="218" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="238" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="258" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/><rect x="278" y="44" width="7" height="26" rx="3.5" fill="#9ca3af"/>
+<rect x="130" y="100" width="140" height="110" rx="6" fill="#f9fafb"/>
+<circle cx="170" cy="140" r="16" fill="#fde68a"/><path d="M136 200l36-44 24 28 22-20 40 36z" fill="#86efac"/>
+<path d="M144 112h60" stroke="#9ca3af" stroke-width="5" stroke-linecap="round"/></g></svg>

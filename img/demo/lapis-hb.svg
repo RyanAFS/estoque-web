@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#fef9c3"/><ellipse cx="200" cy="270" rx="120" ry="9" fill="#00000018"/><g transform="rotate(-30 200 150)">
+<rect x="60" y="132" width="40" height="36" rx="8" fill="#f9a8d4"/><rect x="98" y="132" width="26" height="36" fill="#9ca3af"/>
+<path d="M98 132h4v36h-4zM110 132h4v36h-4z" fill="#6b7280"/>
+<rect x="124" y="132" width="150" height="36" fill="#facc15"/>
+<path d="M124 144h150M124 156h150" stroke="#eab308" stroke-width="3"/><rect x="124" y="132" width="150" height="8" fill="#fde047"/>
+<path d="M274 132l54 18-54 18z" fill="#fcd9a8"/><path d="M314 144l22 6-22 6z" fill="#374151"/>
+<text x="170" y="156" font-family="sans-serif" font-size="14" font-weight="700" fill="#713f12">HB</text></g></svg>

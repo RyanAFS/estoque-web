@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img"><rect width="400" height="300" fill="#fff1f2"/><ellipse cx="200" cy="270" rx="120" ry="9" fill="#00000018"/><g transform="rotate(-12 200 160)">
+<rect x="108" y="108" width="184" height="96" rx="12" fill="#fff" stroke="#e5e7eb" stroke-width="4"/>
+<rect x="108" y="108" width="184" height="96" rx="12" fill="none"/>
+<path d="M108 120a12 12 0 0112-12h70v96h-70a12 12 0 01-12-12z" fill="#3b82f6"/>
+<rect x="190" y="108" width="14" height="96" fill="#2563eb"/>
+<text x="248" y="165" font-family="sans-serif" font-size="22" font-weight="800" fill="#3b82f6" text-anchor="middle">SOFT</text></g>
+<g fill="#e5e7eb"><circle cx="290" cy="232" r="5"/><circle cx="310" cy="240" r="4"/><circle cx="272" cy="242" r="3"/><circle cx="326" cy="228" r="3"/></g></svg>

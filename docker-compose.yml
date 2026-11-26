@@ -1,0 +1,7 @@
+services:
+  estoque-web:
+    build: .
+    container_name: estoque-web
+    ports:
+      - "8080:80"
+    restart: unless-stopped

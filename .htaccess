@@ -1,0 +1,11 @@
+# Tipos corretos para módulos JS e PWA (XAMPP/Apache)
+AddType text/javascript .js .mjs
+AddType application/manifest+json .webmanifest
+
+# O service worker nunca deve ficar preso no cache do navegador
+<IfModule mod_headers.c>
+  <Files "sw.js">
+    Header set Cache-Control "no-cache"
+    Header set Service-Worker-Allowed "/"
+  </Files>
+</IfModule>

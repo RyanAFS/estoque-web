@@ -1,0 +1,42 @@
+FOTOS REAIS DOS PRODUTOS
+========================
+
+1. Coloque aqui as fotos (JPG, PNG ou WebP) com EXATAMENTE os nomes abaixo.
+2. No Admin > Produtos > "Exemplos e fotos" toque em "Importar fotos reais da pasta img/produtos".
+3. As fotos são reduzidas e guardadas no aparelho; a loja passa a mostrá-las no lugar do desenho.
+
+Dicas: foto quadrada ou 4:3, fundo claro, produto centralizado. Use fotos suas, do seu fornecedor
+ou de bancos de imagens com licença livre (ex.: Pexels, Unsplash, Wikimedia Commons).
+Produtos cadastrados por você no Admin: use o botão "Escolher ou tirar foto" na edição, ou
+nomeie o arquivo com o nome do produto sem acentos e com hifens (ex.: Caneta Azul -> caneta-azul.jpg).
+
+ARQUIVO                                                        PRODUTO
+-------                                                        -------
+caderno-universitario-10-materias.jpg                          Caderno universitário 10 matérias
+caderno-brochura-96-folhas.jpg                                 Caderno brochura 96 folhas
+bloco-de-anotacoes-a6.jpg                                      Bloco de anotações A6
+caderno-de-desenho-a4.jpg                                      Caderno de desenho A4
+caneta-esferografica-azul.jpg                                  Caneta esferográfica azul
+lapis-preto-hb.jpg                                             Lápis preto HB
+marca-texto-amarelo.jpg                                        Marca-texto amarelo
+caneta-gel-preta.jpg                                           Caneta gel preta
+lapiseira-0-7-mm.jpg                                           Lapiseira 0,7 mm
+borracha-branca-macia.jpg                                      Borracha branca macia
+papel-sulfite-a4-500-folhas.jpg                                Papel sulfite A4 500 folhas
+papel-colorset-a4-20-folhas.jpg                                Papel colorset A4 (20 folhas)
+bloco-adesivo-76x76-100-folhas.jpg                             Bloco adesivo 76x76 (100 folhas)
+papel-fotografico-a4-20-folhas.jpg                             Papel fotográfico A4 (20 folhas)
+grampeador-medio.jpg                                           Grampeador médio
+pasta-com-elastico.jpg                                         Pasta com elástico
+tesoura-escolar-13-cm.jpg                                      Tesoura escolar 13 cm
+cola-em-bastao-20-g.jpg                                        Cola em bastão 20 g
+fita-adesiva-transparente-12-mm.jpg                            Fita adesiva transparente 12 mm
+clips-galvanizado-100-un.jpg                                   Clips galvanizado (100 un)
+regua-acrilica-30-cm.jpg                                       Régua acrílica 30 cm
+caixa-de-lapis-de-cor-24-cores.jpg                             Caixa de lápis de cor 24 cores
+tinta-guache-6-cores.jpg                                       Tinta guache 6 cores
+giz-de-cera-12-cores.jpg                                       Giz de cera 12 cores
+pincel-chato-n-12.jpg                                          Pincel chato nº 12
+estojo-escolar-duplo.jpg                                       Estojo escolar duplo
+mochila-escolar-media.jpg                                      Mochila escolar média
+lancheira-termica.jpg                                          Lancheira térmica
